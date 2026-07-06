@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Choosing the right AI stack · AI Implementation Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink:#0F1412;
+    --signal:#E8B534;
+    --on-ink:#E9E8E0;
+  }
+  body { background: var(--ink); color: var(--on-ink); font-family: 'IBM Plex Sans', sans-serif; line-height:1.65; padding: 2rem; }
+  h1 { font-family: 'Archivo', sans-serif; font-size: 2.4rem; color: var(--signal); margin-bottom:1.2rem; }
+  a { color: var(--signal); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .container { max-width: 700px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Choosing the right AI stack</h1>
+  <p>Building AI systems is not like building a typical web app. Large language models return non‑deterministic outputs, and your architecture must orchestrate retrieval, guardrails and evaluation to produce consistent results. Choosing the right tools will make this easier【695214487670492†L55-L64】.</p>
+
+  <h2>Language and framework choices</h2>
+  <p>The languages and frameworks you pick shape your developer experience and the model’s behavior. Python, JavaScript and TypeScript align closely with the patterns models learned during training【695214487670492†L71-L77】. Stacks based on Flutter, Swift or Kotlin can work, but you should keep AI logic in a Python or TypeScript backend and limit these languages to the UI【695214487670492†L78-L86】.</p>
+
+  <h2>The layers of an AI stack</h2>
+  <p>A production‑grade AI application is more than just a model call. A robust stack includes several layers【695214487670492†L96-L104】:</p>
+  <ul>
+    <li><strong>Application layer.</strong> Where users interact with the system. Next.js, React or mobile frameworks handle input and display streaming responses【695214487670492†L103-L108】.</li>
+    <li><strong>Backend layer.</strong> Handles validation, authentication and routing. Python (FastAPI) or TypeScript (Node) are common choices【695214487670492†L110-L115】.</li>
+    <li><strong>Orchestration layer.</strong> Plans tool usage, retrieval and guardrails so that model outputs stay predictable. Libraries like LangChain, LlamaIndex and DSPy live here【695214487670492†L117-L123】.</li>
+    <li><strong>Retrieval & memory layer.</strong> Supplies external knowledge. Vector stores like Pinecone, Weaviate, pgvector or Supabase Vector store embeddings and documents【695214487670492†L124-L129】.</li>
+    <li><strong>Model layer.</strong> Provides inference. You might call hosted models such as GPT or Claude, or run local models via Ollama【695214487670492†L132-L136】.</li>
+    <li><strong>Data layer.</strong> Stores user records, logs and domain content. Postgres, MongoDB, Redis or cloud buckets are typical【695214487670492†L139-L143】.</li>
+    <li><strong>Evaluation & monitoring layer.</strong> Tracks quality, drift, latency and errors. Tools like HumanLoop and Phoenix help teams understand model behavior over time【695214487670492†L144-L148】.</li>
+    <li><strong>Deployment & infrastructure layer.</strong> Runs the system in production. Platforms like Vercel, Kubernetes, AWS, GCP, Docker and Fly.io manage scaling and networking【695214487670492†L150-L154】.</li>
+  </ul>
+
+  <p>When choosing your stack, look for tools that your team can maintain. Open‑source libraries and managed services help you iterate quickly, but avoid proprietary platforms that lock you in. Start simple, validate that your solution solves a real problem, and then invest in more sophisticated infrastructure.</p>
+
+  <p><a href="../index.html#programs">← Back to programs</a></p>
+</div>
+</body>
+</html>
