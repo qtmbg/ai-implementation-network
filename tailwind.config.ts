@@ -1,5 +1,5 @@
 import type { Config } from "tailwindcss";
-// Token system: "the operator's manual". Ink base, document paper,
+// Token system: "the operator's manual". Ink base, ivory paper,
 // one spec-yellow signal, steel annotations.
 const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
@@ -7,7 +7,7 @@ const config: Config = {
     extend: {
       colors: {
         ink: { DEFAULT: "#0F1412", "2": "#161E1A", "3": "#1F2823" },
-        paper: { DEFAULT: "#EFEEE8", "2": "#E4E3DB" },
+        paper: { DEFAULT: "#FCFBF6", "2": "#F4F3EE" },
         signal: { DEFAULT: "#E8B534", deep: "#C8991F" },
         steel: "#62716C",
         oi: { DEFAULT: "#E9E8E0", mut: "#9BA5A0" },
